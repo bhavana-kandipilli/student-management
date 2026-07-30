@@ -8,5 +8,11 @@
 //
 int update_student_grade(int id, int new_grade) {
     // TODO: Implement this function
+    for (int i = 0; i < total_students; i++) {
+        if (students[i].id == id) {
+            students[i].grade = new_grade;
+            return 1;
+        }
+    }
     return 0;
 }
